@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T17:51:57.138Z",
+  "updatedAt": "2026-11-28T21:27:56.558Z",
   "jobs": {
     "13494277": {
       "jobId": 13494277,
@@ -1108,6 +1108,14 @@
         },
         {
           "observedAt": "2026-11-28T17:51:42.389Z",
+          "applicantCount": 10,
+          "contractCount": 0,
+          "visible": true,
+          "recruiting": true,
+          "applyDeadline": "2026-12-07"
+        },
+        {
+          "observedAt": "2026-11-28T21:27:52.867Z",
           "applicantCount": 10,
           "contractCount": 0,
           "visible": true,
