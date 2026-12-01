@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T04:21:14.675Z",
+  "generatedAt": "2026-12-01T20:05:30.295Z",
   "timezone": "Asia/Tokyo",
   "today": {
-    "date": "2026-12-01",
-    "dayOfWeek": "火",
-    "dayNumber": 3,
-    "remainingDays": 5
+    "date": "2026-12-02",
+    "dayOfWeek": "水",
+    "dayNumber": 4,
+    "remainingDays": 4
   },
   "currentWeek": "2026-11-29",
   "weeks": [
@@ -41,8 +41,8 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 1,
-            "remainingDays": 5,
+            "expectedByToday": 2,
+            "remainingDays": 4,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -52,7 +52,7 @@
           "postedCount": 2,
           "achieved": true,
           "visibleCount": 2,
-          "applicantTotal": 52,
+          "applicantTotal": 56,
           "jobs": [
             {
               "jobId": 13627851,
@@ -60,7 +60,7 @@
               "url": "https://crowdworks.jp/public/jobs/13627851",
               "postedAt": "2026-11-27T15:30:12+09:00",
               "postedDate": "2026-11-27",
-              "applicantCount": 42,
+              "applicantCount": 46,
               "visible": true,
               "recruiting": true,
               "applyDeadline": "2026-12-11"
@@ -281,8 +281,8 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 1,
-            "remainingDays": 5,
+            "expectedByToday": 2,
+            "remainingDays": 4,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -498,8 +498,8 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 1,
-            "remainingDays": 5,
+            "expectedByToday": 2,
+            "remainingDays": 4,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -698,7 +698,7 @@
       "membersActive": 3,
       "membersAchieved": 1,
       "postedCount": 2,
-      "applicantTotal": 52
+      "applicantTotal": 56
     },
     "2026-11-15": {
       "membersActive": 3,
