@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T12:05:12.035Z",
+  "generatedAt": "2026-12-02T17:11:55.231Z",
   "timezone": "Asia/Tokyo",
   "today": {
-    "date": "2026-12-02",
-    "dayOfWeek": "水",
-    "dayNumber": 4,
-    "remainingDays": 4
+    "date": "2026-12-03",
+    "dayOfWeek": "木",
+    "dayNumber": 5,
+    "remainingDays": 3
   },
   "currentWeek": "2026-11-29",
   "weeks": [
@@ -42,7 +42,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 4,
+            "remainingDays": 3,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -52,7 +52,7 @@
           "postedCount": 2,
           "achieved": true,
           "visibleCount": 2,
-          "applicantTotal": 56,
+          "applicantTotal": 64,
           "jobs": [
             {
               "jobId": 13627851,
@@ -60,10 +60,10 @@
               "url": "https://crowdworks.jp/public/jobs/13627851",
               "postedAt": "2026-11-27T15:30:12+09:00",
               "postedDate": "2026-11-27",
-              "applicantCount": 46,
+              "applicantCount": 54,
               "visible": true,
               "recruiting": true,
-              "applyDeadline": "2026-12-11"
+              "applyDeadline": "2026-12-16"
             },
             {
               "jobId": 13619245,
@@ -282,7 +282,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 4,
+            "remainingDays": 3,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -499,7 +499,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 4,
+            "remainingDays": 3,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -698,7 +698,7 @@
       "membersActive": 3,
       "membersAchieved": 1,
       "postedCount": 2,
-      "applicantTotal": 56
+      "applicantTotal": 64
     },
     "2026-11-15": {
       "membersActive": 3,
