@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T17:11:55.231Z",
+  "generatedAt": "2026-12-03T16:11:28.888Z",
   "timezone": "Asia/Tokyo",
   "today": {
-    "date": "2026-12-03",
-    "dayOfWeek": "木",
-    "dayNumber": 5,
-    "remainingDays": 3
+    "date": "2026-12-04",
+    "dayOfWeek": "金",
+    "dayNumber": 6,
+    "remainingDays": 2
   },
   "currentWeek": "2026-11-29",
   "weeks": [
@@ -42,7 +42,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 3,
+            "remainingDays": 2,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -52,7 +52,7 @@
           "postedCount": 2,
           "achieved": true,
           "visibleCount": 2,
-          "applicantTotal": 64,
+          "applicantTotal": 65,
           "jobs": [
             {
               "jobId": 13627851,
@@ -71,7 +71,7 @@
               "url": "https://crowdworks.jp/public/jobs/13619245",
               "postedAt": "2026-11-23T20:38:50+09:00",
               "postedDate": "2026-11-23",
-              "applicantCount": 10,
+              "applicantCount": 11,
               "visible": true,
               "recruiting": true,
               "applyDeadline": "2026-12-07"
@@ -282,7 +282,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 3,
+            "remainingDays": 2,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -499,7 +499,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 3,
+            "remainingDays": 2,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -698,7 +698,7 @@
       "membersActive": 3,
       "membersAchieved": 1,
       "postedCount": 2,
-      "applicantTotal": 64
+      "applicantTotal": 65
     },
     "2026-11-15": {
       "membersActive": 3,
