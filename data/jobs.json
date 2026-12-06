@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:51:45.988Z",
+  "updatedAt": "2026-12-06T11:05:06.054Z",
   "jobs": {
     "13494277": {
       "jobId": 13494277,
@@ -1011,14 +1011,6 @@
           "applyDeadline": "2026-12-07"
         },
         {
-          "observedAt": "2026-11-24T20:26:02.935Z",
-          "applicantCount": 6,
-          "contractCount": 0,
-          "visible": true,
-          "recruiting": true,
-          "applyDeadline": "2026-12-07"
-        },
-        {
           "observedAt": "2026-11-24T23:20:12.991Z",
           "applicantCount": null,
           "contractCount": null,
@@ -1241,6 +1233,14 @@
           "visible": true,
           "recruiting": true,
           "applyDeadline": "2026-12-07"
+        },
+        {
+          "observedAt": "2026-12-06T11:04:50.801Z",
+          "applicantCount": 12,
+          "contractCount": 0,
+          "visible": true,
+          "recruiting": true,
+          "applyDeadline": "2026-12-07"
         }
       ]
     },
@@ -1368,40 +1368,19 @@
           "visible": true,
           "recruiting": true,
           "applyDeadline": "2026-12-16"
+        },
+        {
+          "observedAt": "2026-12-06T11:04:50.801Z",
+          "applicantCount": 82,
+          "contractCount": 0,
+          "visible": true,
+          "recruiting": true,
+          "applyDeadline": "2026-12-16"
         }
       ]
     }
   },
   "runs": [
-    {
-      "startedAt": "2026-10-26T08:23:31.662Z",
-      "finishedAt": "2026-10-26T08:24:20.354Z",
-      "membersCrawled": 0,
-      "newJobs": 0,
-      "updatedJobs": 0,
-      "mismatchedJobs": 0,
-      "skippedNoEmployerId": 0,
-      "errors": [
-        {
-          "memberId": "m01",
-          "employerId": 7277511,
-          "reason": "list_fetch_failed",
-          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/7277511/job_offers"
-        },
-        {
-          "memberId": "m02",
-          "employerId": 6985030,
-          "reason": "list_fetch_failed",
-          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/6985030/job_offers"
-        },
-        {
-          "memberId": "m03",
-          "employerId": 7078694,
-          "reason": "list_fetch_failed",
-          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/7078694/job_offers"
-        }
-      ]
-    },
     {
       "startedAt": "2026-10-26T16:21:34.594Z",
       "finishedAt": "2026-10-26T16:21:58.591Z",
@@ -2380,6 +2359,16 @@
     {
       "startedAt": "2026-12-06T02:51:21.770Z",
       "finishedAt": "2026-12-06T02:51:45.988Z",
+      "membersCrawled": 3,
+      "newJobs": 0,
+      "updatedJobs": 2,
+      "mismatchedJobs": 0,
+      "skippedNoEmployerId": 0,
+      "errors": []
+    },
+    {
+      "startedAt": "2026-12-06T11:04:39.580Z",
+      "finishedAt": "2026-12-06T11:05:06.054Z",
       "membersCrawled": 3,
       "newJobs": 0,
       "updatedJobs": 2,
