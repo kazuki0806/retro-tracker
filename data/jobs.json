@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:20:43.665Z",
+  "updatedAt": "2026-12-08T21:38:20.932Z",
   "jobs": {
     "13494277": {
       "jobId": 13494277,
@@ -1400,40 +1400,19 @@
           "visible": true,
           "recruiting": true,
           "applyDeadline": "2026-12-16"
+        },
+        {
+          "observedAt": "2026-12-08T21:38:06.338Z",
+          "applicantCount": 106,
+          "contractCount": 0,
+          "visible": true,
+          "recruiting": true,
+          "applyDeadline": "2026-12-16"
         }
       ]
     }
   },
   "runs": [
-    {
-      "startedAt": "2026-10-27T15:45:11.507Z",
-      "finishedAt": "2026-10-27T15:45:58.235Z",
-      "membersCrawled": 0,
-      "newJobs": 0,
-      "updatedJobs": 0,
-      "mismatchedJobs": 0,
-      "skippedNoEmployerId": 0,
-      "errors": [
-        {
-          "memberId": "m01",
-          "employerId": 7277511,
-          "reason": "list_fetch_failed",
-          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/7277511/job_offers"
-        },
-        {
-          "memberId": "m02",
-          "employerId": 6985030,
-          "reason": "list_fetch_failed",
-          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/6985030/job_offers"
-        },
-        {
-          "memberId": "m03",
-          "employerId": 7078694,
-          "reason": "list_fetch_failed",
-          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/7078694/job_offers"
-        }
-      ]
-    },
     {
       "startedAt": "2026-10-28T00:49:20.200Z",
       "finishedAt": "2026-10-28T00:49:43.601Z",
@@ -2393,6 +2372,16 @@
     {
       "startedAt": "2026-12-08T07:20:23.386Z",
       "finishedAt": "2026-12-08T07:20:43.665Z",
+      "membersCrawled": 3,
+      "newJobs": 0,
+      "updatedJobs": 1,
+      "mismatchedJobs": 0,
+      "skippedNoEmployerId": 0,
+      "errors": []
+    },
+    {
+      "startedAt": "2026-12-08T21:37:59.996Z",
+      "finishedAt": "2026-12-08T21:38:20.932Z",
       "membersCrawled": 3,
       "newJobs": 0,
       "updatedJobs": 1,
