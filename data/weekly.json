@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:27:01.315Z",
+  "generatedAt": "2026-12-10T17:34:46.907Z",
   "timezone": "Asia/Tokyo",
   "today": {
-    "date": "2026-12-10",
-    "dayOfWeek": "木",
-    "dayNumber": 5,
-    "remainingDays": 3
+    "date": "2026-12-11",
+    "dayOfWeek": "金",
+    "dayNumber": 6,
+    "remainingDays": 2
   },
   "currentWeek": "2026-12-06",
   "weeks": [
@@ -42,7 +42,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 3,
+            "remainingDays": 2,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -67,7 +67,7 @@
           "postedCount": 2,
           "achieved": true,
           "visibleCount": 2,
-          "applicantTotal": 126,
+          "applicantTotal": 130,
           "jobs": [
             {
               "jobId": 13627851,
@@ -75,7 +75,7 @@
               "url": "https://crowdworks.jp/public/jobs/13627851",
               "postedAt": "2026-11-27T15:30:12+09:00",
               "postedDate": "2026-11-27",
-              "applicantCount": 114,
+              "applicantCount": 118,
               "visible": true,
               "recruiting": true,
               "applyDeadline": "2026-12-16"
@@ -282,7 +282,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 3,
+            "remainingDays": 2,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -499,7 +499,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
-            "remainingDays": 3,
+            "remainingDays": 2,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -704,7 +704,7 @@
       "membersActive": 3,
       "membersAchieved": 1,
       "postedCount": 2,
-      "applicantTotal": 126
+      "applicantTotal": 130
     },
     "2026-11-15": {
       "membersActive": 3,
