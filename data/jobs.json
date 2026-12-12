@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T11:14:47.549Z",
+  "updatedAt": "2026-12-12T11:34:58.731Z",
   "jobs": {
     "13494277": {
       "jobId": 13494277,
@@ -1438,16 +1438,6 @@
   },
   "runs": [
     {
-      "startedAt": "2026-10-29T09:03:43.685Z",
-      "finishedAt": "2026-10-29T09:04:09.606Z",
-      "membersCrawled": 3,
-      "newJobs": 0,
-      "updatedJobs": 2,
-      "mismatchedJobs": 0,
-      "skippedNoEmployerId": 0,
-      "errors": []
-    },
-    {
       "startedAt": "2026-10-29T16:30:12.816Z",
       "finishedAt": "2026-10-29T16:30:38.108Z",
       "membersCrawled": 3,
@@ -2406,6 +2396,16 @@
     {
       "startedAt": "2026-12-11T11:14:27.478Z",
       "finishedAt": "2026-12-11T11:14:47.549Z",
+      "membersCrawled": 3,
+      "newJobs": 0,
+      "updatedJobs": 0,
+      "mismatchedJobs": 0,
+      "skippedNoEmployerId": 0,
+      "errors": []
+    },
+    {
+      "startedAt": "2026-12-12T11:34:40.216Z",
+      "finishedAt": "2026-12-12T11:34:58.731Z",
       "membersCrawled": 3,
       "newJobs": 0,
       "updatedJobs": 0,
