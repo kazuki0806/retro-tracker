@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T08:51:20.705Z",
+  "generatedAt": "2026-12-20T15:28:52.558Z",
   "timezone": "Asia/Tokyo",
   "today": {
-    "date": "2026-12-20",
-    "dayOfWeek": "日",
-    "dayNumber": 1,
-    "remainingDays": 7
+    "date": "2026-12-21",
+    "dayOfWeek": "月",
+    "dayNumber": 2,
+    "remainingDays": 6
   },
   "currentWeek": "2026-12-20",
   "weeks": [
@@ -42,7 +42,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 1,
-            "remainingDays": 7,
+            "remainingDays": 6,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -282,7 +282,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 1,
-            "remainingDays": 7,
+            "remainingDays": 6,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -487,7 +487,7 @@
           "pace": {
             "status": "behind",
             "expectedByToday": 1,
-            "remainingDays": 7,
+            "remainingDays": 6,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
