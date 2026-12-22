@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T09:42:49.118Z",
+  "generatedAt": "2026-12-22T17:41:02.144Z",
   "timezone": "Asia/Tokyo",
   "today": {
-    "date": "2026-12-22",
-    "dayOfWeek": "火",
-    "dayNumber": 3,
-    "remainingDays": 5
+    "date": "2026-12-23",
+    "dayOfWeek": "水",
+    "dayNumber": 4,
+    "remainingDays": 4
   },
   "currentWeek": "2026-12-20",
   "weeks": [
@@ -41,8 +41,8 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 1,
-            "remainingDays": 5,
+            "expectedByToday": 2,
+            "remainingDays": 4,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -281,8 +281,8 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 1,
-            "remainingDays": 5,
+            "expectedByToday": 2,
+            "remainingDays": 4,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
@@ -486,8 +486,8 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 1,
-            "remainingDays": 5,
+            "expectedByToday": 2,
+            "remainingDays": 4,
             "remainingRequired": 2,
             "isCurrentWeek": true,
             "postingDays": []
