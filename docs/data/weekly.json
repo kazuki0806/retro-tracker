@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T01:58:32.426Z",
+  "generatedAt": "2026-12-25T09:40:07.048Z",
   "timezone": "Asia/Tokyo",
   "today": {
     "date": "2026-12-25",
@@ -34,16 +34,28 @@
       "employerIdMissing": false,
       "weeks": {
         "2026-12-20": {
-          "postedCount": 0,
+          "postedCount": 1,
           "achieved": false,
-          "visibleCount": 0,
-          "applicantTotal": 0,
-          "jobs": [],
+          "visibleCount": 1,
+          "applicantTotal": 7,
+          "jobs": [
+            {
+              "jobId": 13682304,
+              "title": "【初心者歓迎】Instagramリール動画の編集スタッフ募集｜継続案件あり",
+              "url": "https://crowdworks.jp/public/jobs/13682304",
+              "postedAt": "2026-12-25T11:56:33+09:00",
+              "postedDate": "2026-12-25",
+              "applicantCount": 7,
+              "visible": true,
+              "recruiting": true,
+              "applyDeadline": "2027-01-08"
+            }
+          ],
           "pace": {
             "status": "behind",
             "expectedByToday": 2,
             "remainingDays": 2,
-            "remainingRequired": 2,
+            "remainingRequired": 1,
             "isCurrentWeek": true,
             "postingDays": []
           }
@@ -679,8 +691,8 @@
     "2026-12-20": {
       "membersActive": 3,
       "membersAchieved": 0,
-      "postedCount": 0,
-      "applicantTotal": 0
+      "postedCount": 1,
+      "applicantTotal": 7
     },
     "2026-12-13": {
       "membersActive": 3,

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T01:58:31.892Z",
+  "updatedAt": "2026-12-25T09:40:07.004Z",
   "jobs": {
     "13494277": {
       "jobId": 13494277,
@@ -1434,19 +1434,32 @@
           "applyDeadline": "2026-12-16"
         }
       ]
+    },
+    "13682304": {
+      "jobId": 13682304,
+      "memberId": "m01",
+      "employerId": 7277511,
+      "url": "https://crowdworks.jp/public/jobs/13682304",
+      "title": "【初心者歓迎】Instagramリール動画の編集スタッフ募集｜継続案件あり",
+      "category": "TikTok・ショート動画",
+      "postedAt": "2026-12-25T11:56:33+09:00",
+      "postedDatePrecision": "second",
+      "postedDateSource": "jsonld",
+      "employerMatches": true,
+      "firstSeenAt": "2026-12-25T09:39:53.238Z",
+      "observations": [
+        {
+          "observedAt": "2026-12-25T09:39:53.238Z",
+          "applicantCount": 7,
+          "contractCount": 0,
+          "visible": true,
+          "recruiting": true,
+          "applyDeadline": "2027-01-08"
+        }
+      ]
     }
   },
   "runs": [
-    {
-      "startedAt": "2026-11-10T17:22:03.185Z",
-      "finishedAt": "2026-11-10T17:22:23.181Z",
-      "membersCrawled": 3,
-      "newJobs": 0,
-      "updatedJobs": 0,
-      "mismatchedJobs": 0,
-      "skippedNoEmployerId": 0,
-      "errors": []
-    },
     {
       "startedAt": "2026-11-11T01:34:07.354Z",
       "finishedAt": "2026-11-11T01:34:28.302Z",
@@ -2332,6 +2345,16 @@
       "finishedAt": "2026-12-25T01:58:31.892Z",
       "membersCrawled": 3,
       "newJobs": 0,
+      "updatedJobs": 0,
+      "mismatchedJobs": 0,
+      "skippedNoEmployerId": 0,
+      "errors": []
+    },
+    {
+      "startedAt": "2026-12-25T09:39:47.249Z",
+      "finishedAt": "2026-12-25T09:40:07.004Z",
+      "membersCrawled": 3,
+      "newJobs": 1,
       "updatedJobs": 0,
       "mismatchedJobs": 0,
       "skippedNoEmployerId": 0,
