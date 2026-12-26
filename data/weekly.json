@@ -1,15 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T09:13:10.174Z",
+  "generatedAt": "2026-12-26T15:58:10.329Z",
   "timezone": "Asia/Tokyo",
   "today": {
-    "date": "2026-12-26",
-    "dayOfWeek": "土",
-    "dayNumber": 7,
-    "remainingDays": 1
+    "date": "2026-12-27",
+    "dayOfWeek": "日",
+    "dayNumber": 1,
+    "remainingDays": 7
   },
-  "currentWeek": "2026-12-20",
+  "currentWeek": "2026-12-27",
   "weeks": [
+    "2026-12-27",
     "2026-12-20",
     "2026-12-13",
     "2026-12-06",
@@ -20,8 +21,7 @@
     "2026-11-01",
     "2026-10-25",
     "2026-10-18",
-    "2026-10-11",
-    "2026-10-04"
+    "2026-10-11"
   ],
   "members": [
     {
@@ -33,11 +33,26 @@
       "startedAt": "2026-10-16",
       "employerIdMissing": false,
       "weeks": {
+        "2026-12-27": {
+          "postedCount": 0,
+          "achieved": false,
+          "visibleCount": 0,
+          "applicantTotal": 0,
+          "jobs": [],
+          "pace": {
+            "status": "behind",
+            "expectedByToday": 1,
+            "remainingDays": 7,
+            "remainingRequired": 2,
+            "isCurrentWeek": true,
+            "postingDays": []
+          }
+        },
         "2026-12-20": {
           "postedCount": 1,
           "achieved": false,
           "visibleCount": 1,
-          "applicantTotal": 17,
+          "applicantTotal": 19,
           "jobs": [
             {
               "jobId": 13682304,
@@ -45,18 +60,18 @@
               "url": "https://crowdworks.jp/public/jobs/13682304",
               "postedAt": "2026-12-25T11:56:33+09:00",
               "postedDate": "2026-12-25",
-              "applicantCount": 17,
+              "applicantCount": 19,
               "visible": true,
               "recruiting": true,
               "applyDeadline": "2027-01-08"
             }
           ],
           "pace": {
-            "status": "behind",
+            "status": "missed",
             "expectedByToday": 2,
-            "remainingDays": 1,
+            "remainingDays": 0,
             "remainingRequired": 1,
-            "isCurrentWeek": true,
+            "isCurrentWeek": false,
             "postingDays": []
           }
         },
@@ -256,21 +271,6 @@
             "isCurrentWeek": false,
             "postingDays": []
           }
-        },
-        "2026-10-04": {
-          "postedCount": 0,
-          "achieved": false,
-          "visibleCount": 0,
-          "applicantTotal": 0,
-          "jobs": [],
-          "pace": {
-            "status": "missed",
-            "expectedByToday": 2,
-            "remainingDays": 0,
-            "remainingRequired": 2,
-            "isCurrentWeek": false,
-            "postingDays": []
-          }
         }
       },
       "excludedMismatched": 0,
@@ -285,7 +285,7 @@
       "startedAt": "2026-10-01",
       "employerIdMissing": false,
       "weeks": {
-        "2026-12-20": {
+        "2026-12-27": {
           "postedCount": 0,
           "achieved": false,
           "visibleCount": 0,
@@ -293,10 +293,25 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 2,
-            "remainingDays": 1,
+            "expectedByToday": 1,
+            "remainingDays": 7,
             "remainingRequired": 2,
             "isCurrentWeek": true,
+            "postingDays": []
+          }
+        },
+        "2026-12-20": {
+          "postedCount": 0,
+          "achieved": false,
+          "visibleCount": 0,
+          "applicantTotal": 0,
+          "jobs": [],
+          "pace": {
+            "status": "missed",
+            "expectedByToday": 2,
+            "remainingDays": 0,
+            "remainingRequired": 2,
+            "isCurrentWeek": false,
             "postingDays": []
           }
         },
@@ -461,21 +476,6 @@
             "isCurrentWeek": false,
             "postingDays": []
           }
-        },
-        "2026-10-04": {
-          "postedCount": 0,
-          "achieved": false,
-          "visibleCount": 0,
-          "applicantTotal": 0,
-          "jobs": [],
-          "pace": {
-            "status": "missed",
-            "expectedByToday": 2,
-            "remainingDays": 0,
-            "remainingRequired": 2,
-            "isCurrentWeek": false,
-            "postingDays": []
-          }
         }
       },
       "excludedMismatched": 0,
@@ -490,7 +490,7 @@
       "startedAt": "2026-10-23",
       "employerIdMissing": false,
       "weeks": {
-        "2026-12-20": {
+        "2026-12-27": {
           "postedCount": 0,
           "achieved": false,
           "visibleCount": 0,
@@ -498,10 +498,25 @@
           "jobs": [],
           "pace": {
             "status": "behind",
-            "expectedByToday": 2,
-            "remainingDays": 1,
+            "expectedByToday": 1,
+            "remainingDays": 7,
             "remainingRequired": 2,
             "isCurrentWeek": true,
+            "postingDays": []
+          }
+        },
+        "2026-12-20": {
+          "postedCount": 0,
+          "achieved": false,
+          "visibleCount": 0,
+          "applicantTotal": 0,
+          "jobs": [],
+          "pace": {
+            "status": "missed",
+            "expectedByToday": 2,
+            "remainingDays": 0,
+            "remainingRequired": 2,
+            "isCurrentWeek": false,
             "postingDays": []
           }
         },
@@ -666,21 +681,6 @@
             "isCurrentWeek": false,
             "postingDays": []
           }
-        },
-        "2026-10-04": {
-          "postedCount": 0,
-          "achieved": false,
-          "visibleCount": 0,
-          "applicantTotal": 0,
-          "jobs": [],
-          "pace": {
-            "status": "missed",
-            "expectedByToday": 2,
-            "remainingDays": 0,
-            "remainingRequired": 2,
-            "isCurrentWeek": false,
-            "postingDays": []
-          }
         }
       },
       "excludedMismatched": 0,
@@ -688,11 +688,17 @@
     }
   ],
   "totals": {
+    "2026-12-27": {
+      "membersActive": 3,
+      "membersAchieved": 0,
+      "postedCount": 0,
+      "applicantTotal": 0
+    },
     "2026-12-20": {
       "membersActive": 3,
       "membersAchieved": 0,
       "postedCount": 1,
-      "applicantTotal": 17
+      "applicantTotal": 19
     },
     "2026-12-13": {
       "membersActive": 3,
@@ -753,12 +759,6 @@
       "membersAchieved": 0,
       "postedCount": 1,
       "applicantTotal": 97
-    },
-    "2026-10-04": {
-      "membersActive": 1,
-      "membersAchieved": 0,
-      "postedCount": 0,
-      "applicantTotal": 0
     }
   }
 }
