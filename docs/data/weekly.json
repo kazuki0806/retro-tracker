@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T01:47:28.761Z",
+  "generatedAt": "2026-12-28T10:33:14.810Z",
   "timezone": "Asia/Tokyo",
   "today": {
     "date": "2026-12-28",
@@ -52,7 +52,7 @@
           "postedCount": 1,
           "achieved": false,
           "visibleCount": 1,
-          "applicantTotal": 20,
+          "applicantTotal": 21,
           "jobs": [
             {
               "jobId": 13682304,
@@ -60,7 +60,7 @@
               "url": "https://crowdworks.jp/public/jobs/13682304",
               "postedAt": "2026-12-25T11:56:33+09:00",
               "postedDate": "2026-12-25",
-              "applicantCount": 20,
+              "applicantCount": 21,
               "visible": true,
               "recruiting": true,
               "applyDeadline": "2027-01-08"
@@ -698,7 +698,7 @@
       "membersActive": 3,
       "membersAchieved": 0,
       "postedCount": 1,
-      "applicantTotal": 20
+      "applicantTotal": 21
     },
     "2026-12-13": {
       "membersActive": 3,
