@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:38:26.766Z",
+  "updatedAt": "2026-12-30T02:20:12.992Z",
   "jobs": {
     "13494277": {
       "jobId": 13494277,
@@ -1543,21 +1543,19 @@
           "visible": true,
           "recruiting": true,
           "applyDeadline": "2027-01-08"
+        },
+        {
+          "observedAt": "2026-12-30T02:19:59.254Z",
+          "applicantCount": 24,
+          "contractCount": 0,
+          "visible": true,
+          "recruiting": true,
+          "applyDeadline": "2027-01-08"
         }
       ]
     }
   },
   "runs": [
-    {
-      "startedAt": "2026-11-15T10:04:41.594Z",
-      "finishedAt": "2026-11-15T10:05:04.820Z",
-      "membersCrawled": 3,
-      "newJobs": 0,
-      "updatedJobs": 2,
-      "mismatchedJobs": 0,
-      "skippedNoEmployerId": 0,
-      "errors": []
-    },
     {
       "startedAt": "2026-11-16T01:27:59.571Z",
       "finishedAt": "2026-11-16T01:28:25.318Z",
@@ -2441,6 +2439,16 @@
     {
       "startedAt": "2026-12-29T17:38:04.523Z",
       "finishedAt": "2026-12-29T17:38:26.766Z",
+      "membersCrawled": 3,
+      "newJobs": 0,
+      "updatedJobs": 1,
+      "mismatchedJobs": 0,
+      "skippedNoEmployerId": 0,
+      "errors": []
+    },
+    {
+      "startedAt": "2026-12-30T02:19:50.208Z",
+      "finishedAt": "2026-12-30T02:20:12.992Z",
       "membersCrawled": 3,
       "newJobs": 0,
       "updatedJobs": 1,
