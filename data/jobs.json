@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:27:05.971Z",
+  "updatedAt": "2027-01-02T02:19:57.403Z",
   "jobs": {
     "13494277": {
       "jobId": 13494277,
@@ -1605,16 +1605,6 @@
   },
   "runs": [
     {
-      "startedAt": "2026-11-19T02:52:25.063Z",
-      "finishedAt": "2026-11-19T02:52:51.016Z",
-      "membersCrawled": 3,
-      "newJobs": 0,
-      "updatedJobs": 2,
-      "mismatchedJobs": 0,
-      "skippedNoEmployerId": 0,
-      "errors": []
-    },
-    {
       "startedAt": "2026-11-19T10:52:07.648Z",
       "finishedAt": "2026-11-19T10:52:31.716Z",
       "membersCrawled": 3,
@@ -2503,6 +2493,35 @@
       "mismatchedJobs": 0,
       "skippedNoEmployerId": 0,
       "errors": []
+    },
+    {
+      "startedAt": "2027-01-02T02:19:10.627Z",
+      "finishedAt": "2027-01-02T02:19:57.403Z",
+      "membersCrawled": 0,
+      "newJobs": 0,
+      "updatedJobs": 0,
+      "mismatchedJobs": 0,
+      "skippedNoEmployerId": 0,
+      "errors": [
+        {
+          "memberId": "m01",
+          "employerId": 7277511,
+          "reason": "list_fetch_failed",
+          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/7277511/job_offers"
+        },
+        {
+          "memberId": "m02",
+          "employerId": 6985030,
+          "reason": "list_fetch_failed",
+          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/6985030/job_offers"
+        },
+        {
+          "memberId": "m03",
+          "employerId": 7078694,
+          "reason": "list_fetch_failed",
+          "message": "募集実績一覧の取得に失敗しました: HTTP 403: https://crowdworks.jp/public/employers/7078694/job_offers"
+        }
+      ]
     }
   ]
 }
